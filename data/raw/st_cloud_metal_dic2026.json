@@ -1,0 +1,87 @@
+{
+ "nodes": [
+  {
+   "id": "metal-token",
+   "facts": [
+    {
+     "es": "Las fuentes no coinciden en cuántos METAL existen. El 27-dic-2026 la P-Chain devolvía unos 377,4 millones (platform.getCurrentSupply), que la documentación de Metal Blockchain define como un límite superior de los METAL existentes, porque no descuenta los quemados. Ese mismo día CoinGecko daba unos 507,6 millones en circulación.",
+     "en": "Sources disagree on how many METAL exist. On 27 Dec 2026 the P-Chain returned about 377.4 million (platform.getCurrentSupply), which the Metal Blockchain documentation defines as an upper bound on the METAL that exist, because it does not account for burnt tokens. The same day CoinGecko gave about 507.6 million in circulation.",
+     "status": "disputed",
+     "date": "2026-12-27",
+     "sources": [
+      {
+       "title": "Metal Blockchain Docs – P-Chain API, platform.getCurrentSupply (API consultada el 27-dic-2026)",
+       "url": "https://docs.metalblockchain.org/apis/metalgo/apis/p-chain"
+      },
+      {
+       "title": "CoinGecko – Metal Blockchain (METAL) (consultado el 27-dic-2026)",
+       "url": "https://www.coingecko.com/en/coins/metal-blockchain"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "st-cloud-fcu",
+   "facts": [
+    {
+     "es": "Las fuentes no coinciden en cuándo abrió a los socios la CU-Digital Asset Vault. Bitcoin Magazine dice que estaba disponible para los socios que cumplían los requisitos desde el 9 de febrero de 2026 y publicó el anuncio el 2 de marzo; Finopotamus también da febrero. Twin Cities Business y CreditUnions.com (contenido patrocinado) dan marzo.",
+     "en": "Sources disagree on when the CU-Digital Asset Vault opened to members. Bitcoin Magazine says it had been available to eligible members since 9 February 2026 and published the announcement on 2 March; Finopotamus also gives February. Twin Cities Business and CreditUnions.com (sponsored content) give March.",
+     "status": "disputed",
+     "date": "2026-02-09",
+     "sources": [
+      {
+       "title": "Bitcoin Magazine – St. Cloud Financial Credit Union rolls out core-integrated digital asset platform (2-mar-2026)",
+       "url": "https://bitcoinmagazine.com/news/st-cloud-financial-union-digital-asset"
+      },
+      {
+       "title": "Finopotamus – 2026 Tekkie Award: Chase Larson, St. Cloud Financial Credit Union (3-ago-2026)",
+       "url": "https://www.finopotamus.com/post/2026-tekkie-award-for-tech-visionary-chase-larson-st-cloud-financial-credit-union"
+      },
+      {
+       "title": "Twin Cities Business – St. Cloud credit union launches digital asset vault (13-abr-2026)",
+       "url": "https://tcbmag.com/st-cloud-credit-union-launches-digital-asset-vault/"
+      },
+      {
+       "title": "CreditUnions.com (contenido patrocinado) – A credit union journey into cryptocurrency and stablecoins (11-may-2026)",
+       "url": "https://creditunions.com/features/a-credit-union-journey-into-cryptocurrency-and-stablecoins/"
+      }
+     ]
+    },
+    {
+     "es": "Según la propia cooperativa, la bóveda superó los 10 bitcoins de sus socios en marzo de 2026, y su web mostraba «28+» el 27 de diciembre de 2026.",
+     "en": "According to the credit union itself, the vault passed 10 bitcoin belonging to members in March 2026, and its website showed “28+” on 27 December 2026.",
+     "status": "self",
+     "date": "2026-12-27",
+     "sources": [
+      {
+       "title": "Finopotamus – St. Cloud Financial Credit Union surpasses 10 Bitcoin in Digital Asset Vault (30-mar-2026)",
+       "url": "https://www.finopotamus.com/post/st-cloud-financial-credit-union-surpasses-10-bitcoin-in-digital-asset-vaulttm-milestone"
+      },
+      {
+       "title": "St. Cloud Financial Credit Union – CU-Digital Asset Vault (consultado el 27-dic-2026)",
+       "url": "https://scfcu.org/digitalassetvault"
+      }
+     ]
+    },
+    {
+     "es": "Una ley de Minnesota (capítulo 93 de 2026) permite a las cooperativas de crédito ofrecer custodia de criptomonedas a sus socios desde el 1 de agosto de 2026, con aviso escrito al regulador estatal al menos 60 días antes. La ley no menciona a St. Cloud ni a Metallicus.",
+     "en": "A Minnesota law (2026 chapter 93) allows credit unions to offer virtual-currency custody to their members from 1 August 2026, with written notice to the state regulator at least 60 days beforehand. The law does not mention St. Cloud or Metallicus.",
+     "status": "confirmed",
+     "date": "2026-08-01",
+     "sources": [
+      {
+       "title": "Minnesota Session Laws 2026, capítulo 93 (H.F. 3709)",
+       "url": "https://www.revisor.mn.gov/laws/2026/0/Session+Law/Chapter/93/"
+      },
+      {
+       "title": "Minnesota House – New Laws 2026: Banks, credit unions can offer virtual currency custody services",
+       "url": "https://www.house.mn.gov/NewLaws/story/2026/5747"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "edges": []
+}
